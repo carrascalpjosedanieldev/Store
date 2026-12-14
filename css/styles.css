@@ -67,3 +67,161 @@ nav a {
 #productos h2 {
     margin-bottom: 30px;
 }
+
+
+/*
+    STORE - Estilos generales
+*/
+
+/* Variables de diseño */
+
+:root {
+    --color-primary: #171717;
+    --color-secondary: #ffffff;
+    --color-gray: #929292;
+    --color-gold: #C5A45B;
+
+    --font-main: Arial, sans-serif;
+
+    --container-width: 1200px;
+}
+
+/* Configuración general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+/* Encabezado */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 24px 5%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--color-primary);
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-primary);
+    font-size: 14px;
+}
+
+/* Botón del carrito */
+
+#cart-button {
+    background-color: var(--color-primary);
+    color: white;
+
+    border: none;
+    padding: 12px 20px;
+
+    cursor: pointer;
+}
+
+/* Portada */
+
+.hero {
+    min-height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px 20px;
+
+    background-color: #eeeeee;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #555555;
+    margin-bottom: 25px;
+}
+
+.hero a {
+    background-color: var(--color-primary);
+    color: white;
+
+    padding: 14px 25px;
+
+    text-decoration: none;
+}
+
+/* Secciones */
+
+#productos,
+#nosotros {
+    max-width: var(--container-width);
+    margin: auto;
+    padding: 70px 25px;
+}
+
+#productos h2,
+#nosotros h2 {
+    margin-bottom: 20px;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: var(--color-primary);
+    color: white;
+
+    text-align: center;
+    padding: 30px;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+}

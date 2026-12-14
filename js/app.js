@@ -1,12 +1,17 @@
 
-console.log("¡Bienvenido a nuestra tienda online!");
+/*
+    STORE - Aplicación principal
+*/
 
-const products = [];
+document.addEventListener("DOMContentLoaded", () => {
 
-const cart = [];
+    console.log("STORE iniciado correctamente.");
 
-const productList = document.getElementById("product-list");
+    console.log("Configuración:", window.STORE_CONFIG);
 
-const cartCount = document.getElementById("cart-count");
+    console.log("Productos:", window.STORE_PRODUCTS);
 
-console.log("La tienda está preparada para recibir productos.");
+    // Actualizar el título del navegador
+    document.title = window.STORE_CONFIG.name;
+
+});
